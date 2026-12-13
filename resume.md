@@ -13,7 +13,7 @@ Extensive experience from large scale services to AI / neural network to embedde
 
 **Some highlights of my accomplishments:**
 
-* Long time support for distributed DB cache services at Facebook / Meta 
+* Long time support for distributed DB cache services at Facebook / Meta.
 
 * The iOS app Artif, utilizing machine learning technologies to process photos and videos. [link](https://itunes.apple.com/app/artif/id1215924638)
 
