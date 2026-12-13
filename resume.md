@@ -48,12 +48,13 @@ EXPERIENCE
 
 Responsible for the reliability, performance and security of large scale distributed DB cache services.
 
-  * Containerization of large scale distributed service
+  * Containerization of large scale distributed services
   * Service performace tuning on new processors and architectures
-  * Realtime monitoring and automatic mitigation of distributedd services
+  * Realtime monitoring and automatic mitigation of distributed services
   * Root cause analysis for large scale real world services
   * Service migration and deprecation
-  * Deployment automation of services with massive dependency
+  * Deployment automation of services with massive dependencies
+  * Load balancing of services with multiple constrains
 
 **Senior Software Engineer, Adaptrum Inc;** San Jose, CA 2017 - 2019
 
