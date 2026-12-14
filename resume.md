@@ -21,8 +21,6 @@ Extensive experience from large scale services to AI / neural network to embedde
 
 * The automation engine for Rivo Robot.
 
-* A text message based commercial promotion and CRM system.
-
 * The IVR system of meituan.com.
 
 * A reverse proxy module for Nginx.
