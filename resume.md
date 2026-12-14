@@ -7,7 +7,7 @@ Xuxiao Lu
 Summary
 -------
 
-Engineer who make things better, available upon request.
+Engineer who makes things better, available upon request.
 
 Extensive experience from large scale services to AI / neural network to embedded systems.
 
